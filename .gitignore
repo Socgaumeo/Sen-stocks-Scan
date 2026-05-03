@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+
+# Cached OHLCV / VNI parquet (regenerable)
+cache/
+cache_backtest/
+cache_backtest_*/
+*.parquet
+
+# Backtest output
+backtest_results/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Secrets
+.env
+*.key
+api_key.json
