@@ -1,0 +1,6 @@
+- [User profile](user_profile.md) — VN stock market researcher building rule-based scanners
+- [Communication style](feedback_communication.md) — Vietnamese, terse, "m"/"tao"
+- [Project status](project_status.md) — bear stress test done, recommendations made, open tasks
+- [GitHub repo](reference_repo.md) — Sen-stocks-Scan public repo
+- [vnstock API](reference_vnstock.md) — sources, intervals, tick availability
+- [Backtest insights](project_backtest_insights.md) — universe choice, filter behavior, regime slicing
